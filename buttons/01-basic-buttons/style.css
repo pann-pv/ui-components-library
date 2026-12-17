@@ -1,0 +1,42 @@
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    text-align: center;    
+    border-radius: 8px;    
+    
+}
+.btn--primary{
+    background: #173f55;
+    color: white;
+    transition: transform 0.5s ease;
+    transition: background-color 0.3s ease; 
+}
+.btn--secondary{
+    background: #cdeae4;
+    color: #173f55;
+    transition: transform 0.3s ease;    
+}
+.btn--outline{
+    background: white;
+    color: #173f55;
+    border: 1px solid #173f55;
+    transition: box-shadow 0.3s ease;
+
+}
+.btn--primary:hover {
+    background: #ff0000;
+    color: black;
+    transform: rotate(5deg);
+}
+.btn--secondary:hover {
+    background: #b1ddd3;
+    border: 2px dotted rgb(0, 0, 0);
+    transform: translateY(15px);
+}
+.btn--outline:hover {
+    background: #173f55;
+    color: white;
+    box-shadow: 0 5px 20px gray;
+
+}
+
