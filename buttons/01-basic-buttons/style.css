@@ -7,9 +7,9 @@
 }
 .btn--primary{
     background: #173f55;
-    color: white;
-    transition: transform 0.5s ease;
-    transition: background-color 0.3s ease; 
+    color: white;     
+    transition: transform 0.5s ease,
+            background-color 0.3s ease;
 }
 .btn--secondary{
     background: #cdeae4;
@@ -39,4 +39,29 @@
     box-shadow: 0 5px 20px gray;
 
 }
+/*
+၃ ခုကို ခွဲသိရမယ်
+transition	ပြောင်းလဲမှုကို ဘယ်လောက်ကြာကြာ၊ ဘယ်လို Smooth ဖြစ်စေမလဲ
+:hover, :focus စသည်	ဘယ်အခြေအနေမှာ ပြောင်းမလဲ
+background-color, opacity, transform စသည်	ဘာကို ပြောင်းမလဲ
+*/
+
+/*
+:hover နဲ့ တွဲသုံးလို့ရတဲ့ Properties
+Mouse တင်တဲ့အခါ ဖြစ်စေချင်တဲ့ Effect တွေပါ။
+Property	Hover မှာ ပြောင်းမယ့်တန်ဖိုး 
+ဥပမာ	Result
+background-color	red	နောက်ခံအရောင်ပြောင်း
+color	white	စာသားအရောင်ပြောင်း
+border-color	blue	Border အရောင်ပြောင်း
+opacity	0.5	တစ်ဝက်မှိန်သွား
+transform	scale(1.1)	10% ကြီးလာ
+transform	translateY(-5px)	အပေါ် 5px တက်
+transform	rotate(5deg)	5° လှည့်
+box-shadow	0 5px 15px #999	အရိပ်ထွက်လာ
+width	200px	အကျယ်ပြောင်း
+height	60px	အမြင့်ပြောင်း
+
+transition က 
+*/
 
